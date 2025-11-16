@@ -1,0 +1,24 @@
+.formContainer {
+  width: 370px;
+  height: 326px;
+  background-color: #ffffff;
+  border-radius: 6px;
+  border: 1px solid #eeeeee;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  overflow: hidden;
+}
+
+.sperater {
+  border: none;
+  height: 1px;
+  background-color: #cdcdcd;
+  width: 340px;
+  margin: 10px 15px;
+}
+.btnContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px 15px;
+}

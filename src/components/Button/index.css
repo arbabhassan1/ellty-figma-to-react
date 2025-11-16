@@ -1,0 +1,10 @@
+.doneButton {
+  width: 340px;
+  height: 40px;
+  border-radius: 4px;
+  padding: 10px 20px 10px 20px;
+  border: none;
+  color: #1f2128;
+  font-size: 14px;
+  font-weight: 400;
+}

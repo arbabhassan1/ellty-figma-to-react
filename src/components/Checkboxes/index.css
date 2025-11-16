@@ -1,0 +1,116 @@
+.checkbox {
+  /* width: 28px;
+  height: 28px; */
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.checkmark {
+  font-size: 16px;
+  font-weight: 200;
+}
+
+/* -------------------------------------- */
+/*  VARIANT 1 – White empty (no border)   */
+/* -------------------------------------- */
+.variant1 {
+  background-color: #ffffff;
+  border: none;
+  appearance: none;
+  pointer-events: none;
+}
+
+/* -------------------------------------- */
+/*  VARIANT 2 – Grey border + light check */
+/* -------------------------------------- */
+.variant2 {
+  background-color: #ffffff;
+  border: 1px solid #bdbdbd;
+}
+
+.variant2.checked .checkmark {
+  color: #e3e3e3; /* light grey check */
+}
+
+/* -------------------------------------- */
+/*  VARIANT 3 – Solid Blue Fill           */
+/* -------------------------------------- */
+.variant3 {
+  background-color: #ffffff; /* blue-500 */
+  border: 1px solid #bdbdbd;
+}
+
+.variant3 .checkmark {
+  color: #878787;
+}
+
+/* -------------------------------------- */
+/*  VARIANT 4 – Blue Fill + soft shadow   */
+/* -------------------------------------- */
+.variant4 {
+  background-color: #5087f8; /* deeper blue */
+  border: none;
+}
+
+.variant4 .checkmark {
+  color: #ffffff;
+}
+
+/* -------------------------------------- */
+/*  VARIANT 5 – Blue with inner border    */
+/* -------------------------------------- */
+.variant5 {
+  background-color: #2469f6;
+}
+
+.variant5 .checkmark {
+  color: #ffffff;
+}
+
+/* -------------------------------------- */
+/*  VARIANT 6 – Blue with outer shadow    */
+/* -------------------------------------- */
+.variant6 {
+  background-color: #5087f8;
+  border: none;
+}
+
+.variant6 .checkmark {
+  color: white;
+}
+
+/* -------------------------------------- */
+/*  VARIANT 7 – Blue with inset ring      */
+/* -------------------------------------- */
+.variant7 {
+  background-color: #2469f6;
+  border: 3px solid rgba(195, 215, 247, 0.897);
+}
+
+.variant7 .checkmark {
+  color: white;
+}
+
+/* -------------------------------------- */
+/*  VARIANT 8 – Grey border + grey check  */
+/* -------------------------------------- */
+.variant8 {
+  background-color: #ffffff;
+  border: 1px solid #bdbdbd;
+}
+
+.variant8.checked .checkmark {
+  color: #e3e3e3;
+}
+
+/* -------------------------------------- */
+/*  VARIANT 9 – White disabled box        */
+/* -------------------------------------- */
+.variant9 {
+  background-color: #ffffff;
+  border: 1px solid #cdcdcd;
+}
