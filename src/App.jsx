@@ -29,6 +29,16 @@ export default function App() {
       <AllPageSection />
 
       <Form />
+      {/* Footer */}
+      <div className="footer">
+        Developed by Your{" "}
+        <a
+          href={"mailto:work.arbabhassan@gmail.com"}
+          style={{ color: "#000", textDecoration: "none", fontWeight: 600 }}
+        >
+          Arbab Hassan
+        </a>
+      </div>
     </div>
   );
 }
